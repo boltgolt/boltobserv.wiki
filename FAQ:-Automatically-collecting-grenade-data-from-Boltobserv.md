@@ -33,7 +33,7 @@ Only a grenade ID, the map played, the type of grenade and the position of the t
 }
 ```
 
-The grenade ID is send to try to keep duplicates out of the dataset. It identifies a grenade thrown in a particular game, so 2 observers don't report duplicates when observing the game game.
+The grenade ID is send to try to keep duplicates out of the dataset. It identifies a grenade thrown in a particular game, so 2 observers don't report duplicates when observing the same game.
 
 ### What is this data used for?
 
