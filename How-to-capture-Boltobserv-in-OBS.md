@@ -20,4 +20,4 @@ This is normal. If it asks you if you want to install or update config files, do
 
 Use `http://127.0.0.1:36364` as the URL, and do not forget to remove the "Custom styles" at the bottom of the dialog.
 
-For the best anti-aliasing, set the browser size twice as large as possible and scale the source down in OBS.
+For the best anti-aliasing, set the browser size twice as large and scale the source down in OBS.
