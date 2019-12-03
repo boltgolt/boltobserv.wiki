@@ -21,7 +21,7 @@ The simplest possible example of a keybind would be:
 
 ```json
 {
-	"Capslock": "window.fullscreen:toggle"
+	"Capslock": "window.fullscreen->toggle"
 }
 ```
 
@@ -31,7 +31,11 @@ A more complicated keybind could be:
 
 ```json
 {
-	"Control+Alt+O": ["window.fullscreen:on", "functions.sleep(5)", "window.fullscreen:off"]
+	"Control+Alt+O": [
+		"window.fullscreen->on", 
+		"functions.sleep(5)", 
+		"window.fullscreen->off"
+	]
 }
 ```
 
@@ -88,16 +92,18 @@ Commands come in 2 different types: "Actions" can only set a value to on or off,
 
 Actions are persistent boolean values that can either be on (true) or off (false). They can be used to change settings dynamically while the radar is running.
 
-The value of an action can be set by appending either `:on` or `:off` to the end of an action name. It's also possible to use `:toggle` to toggle the value on or off.
+The value of an action can be set by appending either `->on` or `->off` to the end of an action name. It's also possible to use `->toggle` to toggle the value on or off.
 
-For example `window.fullscreen:off` or `radar.autozoom:toggle`
+For example `window.fullscreen->off` or `radar.autozoom->toggle`
 
 <details><summary><strong>Click to show available actions</strong></summary><p>
 
-| Action                  | Description                                        |
-|:------------------------|:---------------------------------------------------|
-| `window.fullscreen`     | Set program window to full screen (non-browser)
-| `radar.autozoom`        | Set automatic zoom
+| Action                    | Description                                        |
+|:--------------------------|:---------------------------------------------------|
+| `window.fullscreen`       | Set program window to full screen (non-browser)
+| `window.mousePassthrough` | Set if mouse clicks register on the window below the radar
+| `radar.autozoom`          | Set automatic zoom
+
 
 </p></details>
 
@@ -116,6 +122,10 @@ For example `functions.reload()` or `functions.sleep(10)`
 |:------------------------|:---------|:---------------------------------------------------|
 | `functions.reload`      | N/A      | Reset all windows and browsers, useful if radar is stuck
 | `functions.sleep`       | Number   | Wait the specified amount of seconds before executing the next command
+| `window.width`          | Number   | Set the width of the window
+| `window.height`         | Number   | Set the height of the window
+| `window.top`            | Number   | Set how many pixels the window is positioned from the top of the screen
+| `window.left`           | Number   | Set how many pixels the window is positioned from the left of the screen
 
 </p></details>
 
